@@ -1,0 +1,2 @@
+# Loxydepo
+Herşey mevcut
