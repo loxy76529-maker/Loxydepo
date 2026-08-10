@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benim Sitem</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      background:#0b0b12;color:#fff;line-height:1.6;
+    }
+    nav{
+      position:fixed;top:0;width:100%;z-index:10;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 7%;background:rgba(11,11,18,.8);
+      backdrop-filter:blur(12px);border-bottom:1px solid #252536;
+    }
+    .logo{font-size:22px;font-weight:800}
+    nav a{color:#ccc;text-decoration:none;margin-left:22px}
+    nav a:hover{color:#fff}
+    .hero{
+      min-height:100vh;display:flex;align-items:center;justify-content:center;
+      text-align:center;padding:100px 20px 40px;
+      background:radial-gradient(circle at 50% 20%,#32205f 0,#15132a 35%,#0b0b12 70%);
+    }
+    .hero h1{font-size:clamp(42px,9vw,82px);margin-bottom:14px}
+    .hero p{color:#bbb;font-size:18px;max-width:650px;margin:auto}
+    .btn{
+      display:inline-block;margin-top:28px;padding:13px 24px;
+      border-radius:12px;background:#fff;color:#111;text-decoration:none;font-weight:700;
+    }
+    section{padding:90px 7%;max-width:1100px;margin:auto}
+    h2{font-size:34px;margin-bottom:25px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{
+      background:#151520;border:1px solid #29293b;border-radius:18px;
+      padding:25px;transition:.2s;
+    }
+    .card:hover{transform:translateY(-4px);border-color:#55556f}
+    .card h3{margin-bottom:8px}
+    .card p{color:#aaa}
+    footer{text-align:center;padding:30px;color:#777;border-top:1px solid #222}
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Benim Sitem</div>
+  <div>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#projeler">Projeler</a>
+    <a href="#iletisim">İletişim</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Hoş Geldin 👋</h1>
+    <p>Kendimi, projelerimi ve yaptığım şeyleri paylaşacağım kişisel web sitem.</p>
+    <a class="btn" href="#projeler">Projelerime Bak</a>
+  </div>
+</header>
+
+<section id="hakkimda">
+  <h2>Hakkımda</h2>
+  <p style="color:#aaa;max-width:750px">
+    Buraya kendin hakkında istediğin bilgileri yazabilirsin. Bu alanı daha sonra
+    tamamen değiştirebiliriz.
+  </p>
+</section>
+
+<section id="projeler">
+  <h2>Projeler</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🎮 Oyun</h3>
+      <p>Oyunlar, ayarlar ve oyunla ilgili projelerim.</p>
+    </div>
+    <div class="card">
+      <h3>💻 Web</h3>
+      <p>Hazırladığım web siteleri ve tasarımlar.</p>
+    </div>
+    <div class="card">
+      <h3>🚀 Diğer</h3>
+      <p>Denediğim farklı projeler ve çalışmalar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim">
+  <h2>İletişim</h2>
+  <p style="color:#aaa">Buraya sosyal medya veya iletişim bağlantılarını ekleyebiliriz.</p>
+</section>
+
+<footer>
+  © 2026 Benim Sitem
+</footer>
+
+</body>
+</html>
